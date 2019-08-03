@@ -1,1 +1,1 @@
-* Running setup.php before anything else
+* Running setup.php before anything else: `https://www.movescount.com/admin/setup.php`
