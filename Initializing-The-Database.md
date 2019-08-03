@@ -1,0 +1,1 @@
+* Running setup.php before anything else
