@@ -1,0 +1,1 @@
+* Synchronization via MovesLink2 to emulated server
