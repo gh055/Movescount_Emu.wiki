@@ -13,6 +13,6 @@
     192.168.2.1   www.suunto.com
 
 ## Notes For Mac OS Users
-* To ensure that your changed DNS settings become active immediately under Mac OS, either
-  * log out and log in again, **or**
-  * Open *Terminal* and run the command `sudo killall -HUP mDNSResponder`
+To ensure that your changed DNS settings become active immediately under Mac OS, either
+* log out and log in again, **or**
+* Open *Terminal* and run the command `sudo killall -HUP mDNSResponder`
