@@ -13,5 +13,6 @@
   * [[Managing Moves]]
   * [[Configuring Watch Settings]]
   * [[Configuring Watch Custom Modes]]
+* [[Roadmap]]
  
 (Suunto, MovesCount, MovesLink and Ambit are trademarks of their respective owners. They are referenced in this project under the "Fair Use" provisions of the copyright law for educational and research purposes.)
