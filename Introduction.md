@@ -1,0 +1,1 @@
+* Emulation of Suunto's Movescount synchronization server for older Ambit watches
